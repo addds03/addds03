@@ -1,5 +1,3 @@
-![Aditya Gaikwad]
-
 
 - 🔭 I’m currently creating a barebones script to create visualizations for football.
 - 🌱 I’m currently solving machine learning problems using 'fastai'.
